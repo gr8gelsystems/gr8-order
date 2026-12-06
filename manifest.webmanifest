@@ -1,7 +1,7 @@
 {
- "name": "JENNYSGR8ORDERS",
- "short_name": "JENNYSGR8ORDERS",
- "description": "JENNYSGR8ORDERS - GR8 GEL order entry",
+ "name": "JENNY'S GR8 ORDER FORM",
+ "short_name": "JENNY'S GR8",
+ "description": "JENNY'S GR8 ORDER FORM - GR8 GEL order entry",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
