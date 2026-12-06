@@ -1,7 +1,7 @@
 {
- "name": "GR8 GEL Orders",
- "short_name": "GR8 Orders",
- "description": "GR8 GEL order entry for Jenny",
+ "name": "JENNYSGR8ORDERS",
+ "short_name": "JENNYSGR8ORDERS",
+ "description": "JENNYSGR8ORDERS - GR8 GEL order entry",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
