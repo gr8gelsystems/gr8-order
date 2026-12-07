@@ -5,6 +5,11 @@ set -euo pipefail
 SRC="/workspace/gr8-order-app/site"
 DEST="$(cd "$(dirname "$0")" && pwd)"
 
+# Safety: never publish a build whose direct-send WEBAPP_URL is still the placeholder
+if grep -q 'PASTE_DEPLOYMENT_ID_HERE' "$SRC/index.html"; then
+  echo "REFUSING to publish: WEBAPP_URL is not set in /workspace/gr8-order-app/tools/client_config.json (rebuild after setting it)." >&2; exit 1
+fi
+
 if [[ ! -d "$SRC" ]]; then
   echo "Source not found: $SRC" >&2
   exit 1
