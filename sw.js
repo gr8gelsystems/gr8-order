@@ -1,5 +1,5 @@
-// JENNY'S GR8 ORDER FORM service worker - offline cache. Bump happens automatically on each build (2026-12-15.0958).
-const CACHE = 'gr8-orders-c7eb15d844';
+// JENNY'S GR8 ORDER FORM service worker - offline cache. Bump happens automatically on each build (2026-12-15.1041).
+const CACHE = 'gr8-orders-e81e81eeab';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('gr8-orders-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
